@@ -4,6 +4,27 @@ General form: `[captures](parameters) -> return_type { body }`
 
 Programs were compiled with GCC 13.3 using `-std=c++23`, except the deducing `this` example, which used GCC 14.
 
+## Index
+
+- [C++11](#c11)
+  - [1\. Basic lambda](#1-basic-lambda)
+  - [2\. Capture by value and reference](#2-capture-by-value-and-reference)
+  - [3\. Mutable lambda](#3-mutable-lambda)
+- [C++14](#c14)
+  - [4\. Generic lambda](#4-generic-lambda)
+  - [5\. Init capture (move capture)](#5-init-capture-move-capture)
+- [C++17](#c17)
+  - [6\. constexpr lambda](#6-constexpr-lambda)
+  - [7\. Capture \*this](#7-capture-this)
+- [C++20](#c20)
+  - [8\. Template lambda](#8-template-lambda)
+  - [9\. Parameter pack in init capture](#9-parameter-pack-in-init-capture)
+- [C++23](#c23)
+  - [10\. Optional parentheses](#10-optional-parentheses)
+  - [11\. Deducing this (recursive lambda)](#11-deducing-this-recursive-lambda)
+  - [12\. static lambda](#12-static-lambda)
+- [Summary](#summary)
+
 ## C++11
 
 ### 1. Basic lambda
@@ -273,10 +294,10 @@ int main() {
 
 ## Summary
 
-| Standard | What it added for lambdas |
-|---|---|
-| C++11 | Lambdas, captures, `mutable` |
-| C++14 | Generic lambdas, init capture |
-| C++17 | `constexpr` lambdas, `*this` capture |
-| C++20 | Template parameter lists, pack init capture |
-| C++23 | Optional `()`, deducing `this`, `static` lambdas |
+| Standard | What it added for lambdas (click for example) | Reference |
+|---|---|---|
+| [C++11](#c11) | [Lambdas](#1-basic-lambda), [captures](#2-capture-by-value-and-reference), [`mutable`](#3-mutable-lambda) | [cppreference](https://en.cppreference.com/w/cpp/language/lambda) |
+| [C++14](#c14) | [Generic lambdas](#4-generic-lambda), [init capture](#5-init-capture-move-capture) | [cppreference](https://en.cppreference.com/w/cpp/language/lambda) |
+| [C++17](#c17) | [`constexpr` lambdas](#6-constexpr-lambda), [`*this` capture](#7-capture-this) | [cppreference](https://en.cppreference.com/w/cpp/language/lambda) |
+| [C++20](#c20) | [Template parameter lists](#8-template-lambda), [pack init capture](#9-parameter-pack-in-init-capture) | [cppreference](https://en.cppreference.com/w/cpp/language/lambda) |
+| [C++23](#c23) | [Optional `()`](#10-optional-parentheses), [deducing `this`](#11-deducing-this-recursive-lambda), [`static` lambdas](#12-static-lambda) | [cppreference](https://en.cppreference.com/w/cpp/language/lambda) |
